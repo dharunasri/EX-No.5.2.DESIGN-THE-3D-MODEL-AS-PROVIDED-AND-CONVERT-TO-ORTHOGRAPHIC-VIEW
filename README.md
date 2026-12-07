@@ -10,6 +10,7 @@ To create orthographic view of given 3D model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+
 1. Create a New Design:
 
 Open Autodesk Fusion 360, create a new design, and set the units to match the reference drawing.
